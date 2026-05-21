@@ -13,6 +13,13 @@
 	"upload_source_maps": true,
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"kv_namespaces": [
+		{
+			"binding": "CONFIG",
+			"id": "950747b3a53348c9b0f5f6658681f9d0",
+			"remote": true
+		}
 	]
 	/**
 	 * Smart Placement
